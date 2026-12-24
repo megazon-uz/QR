@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>Megazon va Stroymir</title>
+<meta name="claude:search" content="Yangi yil bezakli havolalar sahifasi. Ikki katta tugma bor: MEGAZON (taxta va metal baza) va Stroymir, har biri o'z saytini ochadi. Fonda qorli kecha, bezatilgan archa, chiroqlar va yog'ayotgan qor. QR kod orqali ochiladigan link-in-bio sahifa.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lobster&family=Rubik:wght@500;800&display=swap">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:#3d0c38;color:#fff;font:500 17px/1.4 Rubik,system-ui,sans-serif;overflow-x:hidden}
+.scene{position:fixed;inset:0;width:100%;height:100%;overflow:visible}
+#snow{position:fixed;inset:0;overflow:hidden;pointer-events:none}
+#snow i{position:absolute;top:-12px;border-radius:50%;background:#fff;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(40px,calc(100vh + 30px))}}
+.b{animation:glow 2.4s ease-in-out infinite alternate}
+.b:nth-child(even){animation-delay:-1.2s}
+@keyframes glow{from{opacity:.55}to{opacity:1}}
+main{position:relative;min-height:100%;width:min(100% - 40px,440px);margin:auto;padding:max(84px,11vh) 0 32px;display:flex;flex-direction:column;gap:22px}
+h1{font:400 clamp(38px,11vw,52px)/1.05 Lobster,Georgia,cursive;text-align:center;text-wrap:balance;margin:0 0 14px;text-shadow:0 2px 14px #3a0a2a}
+a{position:relative;display:flex;flex-direction:column;justify-content:center;min-height:112px;padding:30px 64px 18px 24px;border-radius:20px;color:#fff;text-decoration:none;box-shadow:0 10px 0 var(--d),0 18px 30px #2a062080;transition:transform .12s,box-shadow .12s}
+a.m{background:#c9152b;--d:#8a0b1c}
+a.s{background:#0c7a4d;--d:#07502f}
+a:active{transform:translateY(7px);box-shadow:0 3px 0 var(--d)}
+a:focus-visible{outline:4px solid #ffe08a;outline-offset:5px}
+a b{font-weight:800;font-size:31px;line-height:1.1}
+a span{font-size:18px;margin-top:4px}
+a .cap{position:absolute;left:-5px;top:-9px;width:calc(100% + 10px);height:32px}
+a .go{position:absolute;right:22px;top:calc(50% + 6px);width:28px;height:28px;margin-top:-14px}
+@media(prefers-reduced-motion:reduce){.b,#snow i{animation:none}a{transition:none}}
+</style>
+</head>
+<body>
+<svg class="scene" viewBox="0 0 400 800" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d0c38"/><stop offset=".55" stop-color="#a02a55"/><stop offset=".8" stop-color="#f08a72"/></linearGradient>
+<linearGradient id="sn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e6bfd3"/></linearGradient>
+<linearGradient id="tr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1c8a5c"/><stop offset="1" stop-color="#0a4a3a"/></linearGradient>
+<radialGradient id="h"><stop offset="0" stop-color="#ffe9a8" stop-opacity=".75"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="-1600" width="3600" height="800" fill="url(#sky)"/>
+<path d="M-1600 800V700L-800 620Q-500 520-250 600T60 570T300 590T600 550T1200 610L2000 700V800H-1600Z" fill="#c9688a"/>
+<path d="M-1600 800V700L-800 670Q-450 590-120 650T200 630T520 640T1200 640L2000 700V800H-1600Z" fill="#eab0c4"/>
+<g id="house"><path d="M48 640h84v62H48z" fill="#7a2440"/><path d="M106 640h26v62h-26z" fill="#5a1732"/><path d="M36 646 90 600l54 46q-8 7-16 0q-9 8-19 0q-9 8-19 0q-10 8-19 0q-9 8-17 0q-9 7-18 0Z" fill="#fff"/><path d="M112 598h13v26l-13-11z" fill="#5a1732"/><rect class="b" x="60" y="660" width="20" height="20" rx="2" fill="#ffd978"/><path d="M70 660v20M60 670h20" stroke="#7a2440" stroke-width="2"/><path d="M92 702v-32q9-9 18 0v32z" fill="#ffd978"/></g>
+<path d="M-1600 800V700L-800 720Q-400 660-60 706T240 700T540 690T1200 710L2000 700V800H-1600Z" fill="url(#sn)"/>
+<g transform="translate(300 742)">
+<circle cy="-150" r="150" fill="url(#h)"/>
+<ellipse cx="10" cy="4" rx="82" ry="10" fill="#cf9bb8"/>
+<path d="M-9-30H9V3H-9z" fill="#5a2a26"/>
+<path d="M0-150Q30-70 80-34Q62-18 42-28Q22-12 0-24Q-22-12-42-28Q-62-18-80-34Q-30-70 0-150Z" fill="url(#tr)"/>
+<path d="M0-196Q24-124 64-90Q48-76 32-85Q16-72 0-82Q-16-72-32-85Q-48-76-64-90Q-24-124 0-196Z" fill="url(#tr)"/>
+<path d="M0-238Q16-178 46-148Q32-136 20-144Q10-134 0-141Q-10-134-20-144Q-32-136-46-148Q-16-178 0-238Z" fill="url(#tr)"/>
+<path d="M-34-150Q6-142 30-168M-50-93Q8-80 47-112M-66-38Q8-20 62-56" fill="none" stroke="#ffd978" stroke-width="2.5"/>
+<g id="balls"></g>
+<path d="m0-262 7 15 17 2-12 12 3 17-15-8-15 8 3-17-12-12 17-2z" fill="#ffe08a"/>
+</g>
+<g transform="translate(212 748)"><path d="M0-30h40V4H0z" fill="#c9152b"/><path d="M28-30h12V4H28z" fill="#97101f"/><path d="M15-30h8V4h-8z" fill="#ffe08a"/><path d="M19-30q-18-16-15-2 5 4 15 2 18-16 15-2-5 4-15 2" fill="#ffe08a"/></g>
+<path d="M-1600 800V700L-800 768Q-300 736 60 758T420 752T1200 762L2000 700V800H-1600Z" fill="#fff"/>
+</svg>
+<svg id="lights" aria-hidden="true" style="position:absolute;top:0;left:0;width:100%;height:80px"></svg>
+<div id="snow" aria-hidden="true"></div>
+<main>
+<h1>Yangi yilingiz bilan!</h1>
+<a class="m" href="https://megazon-uz.vercel.app/"><b>MEGAZON</b><span>Taxta va metal baza</span></a>
+<a class="s" href="https://stroy-mir.vercel.app/"><b>Stroymir</b></a>
+</main>
+<script>
+{
+const cols=['#ff4d5e','#ffe08a','#7fe3ff','#ffffff','#ff9d3c'];
+// tugmalar ustidagi qor va strelka
+for(const a of document.querySelectorAll('main a'))a.insertAdjacentHTML('beforeend','<svg class="cap" viewBox="0 0 400 32" preserveAspectRatio="none" aria-hidden="true"><path d="M8 20Q0 4 22 4Q110-3 200 3T378 4Q400 4 392 20Q380 32 364 20Q340 14 322 24Q300 34 280 20Q240 12 214 22Q190 32 168 19Q130 12 108 24Q86 34 66 20Q48 14 36 24Q18 32 8 20Z" fill="#fff"/></svg><svg class="go" viewBox="0 0 28 28" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 4 10 10-10 10"/></svg>');
+// archa o'yinchoqlari
+const pts=[[-20,-149],[8,-152],[26,-164],[-34,-90],[-8,-86],[18,-93],[40,-107],[-48,-35],[-18,-29],[14,-32],[44,-45],[-4,-116],[10,-60],[-26,-60],[2,-185]];
+document.getElementById('balls').innerHTML=pts.map(([x,y],i)=>`<circle class="b" cx="${x}" cy="${y}" r="5" fill="${cols[i%5]}"/>`).join('');
+// tepadagi chiroqlar
+const L=document.getElementById('lights');
+const draw=()=>{
+  const w=L.clientWidth,n=Math.max(2,Math.round(w/190)),s=w/n;let p='M0 8',o='';
+  for(let k=0;k<n;k++){
+    p+=`Q${s*(k+.5)} 72 ${s*(k+1)} 8`;
+    for(let j=1;j<6;j++){const t=j/6,y=8+128*t*(1-t);o+=`<g class="b" transform="translate(${s*(k+t)} ${y})"><path d="M-3-1h6v5h-6z" fill="#2c0a26"/><path d="M0 20Q-8 11-4 4H4Q8 11 0 20Z" fill="${cols[(k*5+j)%5]}"/></g>`}
+  }
+  L.innerHTML=`<path d="${p}" fill="none" stroke="#2c0a26" stroke-width="2.5"/>`+o;
+};
+const ro=new ResizeObserver(draw);ro.observe(L);
+// qor
+document.getElementById('snow').innerHTML=Array.from({length:46},()=>{const r=3+Math.random()*5,t=7+Math.random()*9;return `<i style="left:${Math.random()*100}%;width:${r}px;height:${r}px;opacity:${.5+Math.random()*.5};animation-duration:${t}s;animation-delay:-${Math.random()*t}s"></i>`}).join('');
+}
+</script>
+</body>
+</html>
